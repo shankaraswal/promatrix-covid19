@@ -12,6 +12,7 @@ import Header from "./Components/Common/Header";
 import Footer from "./Components/Common/Footer";
 import Home from "./Components/Home/Home";
 import Pickup from "./Components/Pickup/Pickup";
+import DevStatus from "./Components/DevStatus/DevStatus";
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
           <Switch>
             <Route exact path='/' component={Home} />
             <Route path='/donate' component={Pickup} />
+            <Route path='/dev-status' component={DevStatus} />
           </Switch>
           <Footer />
         </div>
