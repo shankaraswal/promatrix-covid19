@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Background circle -->
+  <circle cx="16" cy="16" r="15" fill="#e74c3c" stroke="#c0392b" stroke-width="2"/>
+  
+  <!-- Medical cross -->
+  <rect x="14" y="8" width="4" height="16" fill="white" rx="1"/>
+  <rect x="8" y="14" width="16" height="4" fill="white" rx="1"/>
+  
+  <!-- Small heart symbol for connection -->
+  <path d="M20 10c-1.5-1.5-4-1.5-4 1s4 4 4 4 4-2.5 4-4-2.5-2.5-4-1z" fill="#27ae60" stroke="white" stroke-width="0.5"/>
+  
+  <!-- Connection dots -->
+  <circle cx="6" cy="6" r="1.5" fill="#3498db"/>
+  <circle cx="26" cy="26" r="1.5" fill="#3498db"/>
+  <circle cx="6" cy="26" r="1.5" fill="#3498db"/>
+</svg>
