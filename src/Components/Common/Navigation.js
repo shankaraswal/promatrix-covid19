@@ -30,12 +30,7 @@ export default class Navigation extends Component {
                 </NavLink>
               </li>
               <li className='nav-item'>
-                <NavLink className='nav-link' to='/dev-status'>
-                  Dev Status
-                </NavLink>
-              </li>
-              <li className='nav-item'>
-                <NavLink className='nav-link' to='/'>
+                <NavLink className='nav-link' to='/about'>
                   About Us
                 </NavLink>
               </li>
@@ -56,6 +51,11 @@ export default class Navigation extends Component {
                 Register
               </Link>
             </div>
+            <span className='btn bgn-default btnReg'>
+              <NavLink to='/dev-status'>
+                Dev Status
+              </NavLink>
+            </span>
           </div>
         </div>
       </nav>
