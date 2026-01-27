@@ -1,12 +1,5 @@
 {
-  "version": 2,
-  "build": {
-    "env": {
-      "NODE_OPTIONS": "--openssl-legacy-provider"
-    }
-  },
-  "buildCommand": "./build.sh",
-  "outputDirectory": "build",
-  "framework": null,
-  "installCommand": "npm ci"
+  "framework": "create-react-app",
+  "buildCommand": "npm run build",
+  "outputDirectory": "build"
 }

@@ -1,4 +1,3 @@
-import React from "react";
 import "./DevStatus.css";
 
 export default function DevStatus() {
@@ -6,17 +5,16 @@ export default function DevStatus() {
     {
       category: "Frontend Framework",
       items: [
-        { name: "React", version: "16.13.1", purpose: "Core UI framework", status: "✅ Implemented" },
-        { name: "React DOM", version: "16.13.1", purpose: "DOM rendering", status: "✅ Implemented" },
-        { name: "React Router", version: "5.1.2", purpose: "Client-side routing", status: "✅ Implemented" },
-        { name: "React Router DOM", version: "5.1.2", purpose: "DOM bindings for routing", status: "✅ Implemented" }
+        { name: "React", version: "18.2.0", purpose: "Core UI framework", status: "✅ Implemented" },
+        { name: "React DOM", version: "18.2.0", purpose: "DOM rendering", status: "✅ Implemented" },
+        { name: "React Router DOM", version: "6.22.0", purpose: "Client-side routing", status: "✅ Implemented" }
       ]
     },
     {
       category: "Build Tools & Development",
       items: [
-        { name: "React Scripts", version: "3.4.1", purpose: "Build toolchain & dev server", status: "✅ Implemented" },
-        { name: "Node.js", version: "16.x (Docker)", purpose: "Runtime environment", status: "✅ Implemented" },
+        { name: "React Scripts", version: "5.0.1", purpose: "Build toolchain & dev server", status: "✅ Implemented" },
+        { name: "Node.js", version: "18+ (Docker: 17)", purpose: "Runtime environment", status: "✅ Implemented" },
         { name: "Docker", version: "Latest", purpose: "Containerization", status: "✅ Implemented" },
         { name: "Docker Compose", version: "Latest", purpose: "Multi-container orchestration", status: "✅ Implemented" }
       ]
@@ -24,9 +22,9 @@ export default function DevStatus() {
     {
       category: "Testing Framework",
       items: [
-        { name: "@testing-library/jest-dom", version: "4.2.4", purpose: "Jest DOM matchers", status: "✅ Available" },
-        { name: "@testing-library/react", version: "9.5.0", purpose: "React component testing", status: "✅ Available" },
-        { name: "@testing-library/user-event", version: "7.2.1", purpose: "User interaction testing", status: "✅ Available" }
+        { name: "@testing-library/jest-dom", version: "6.4.2", purpose: "Jest DOM matchers", status: "✅ Available" },
+        { name: "@testing-library/react", version: "14.2.1", purpose: "React component testing", status: "✅ Available" },
+        { name: "@testing-library/user-event", version: "14.5.2", purpose: "User interaction testing", status: "✅ Available" }
       ]
     },
     {
@@ -35,46 +33,6 @@ export default function DevStatus() {
         { name: "CSS3", version: "Latest", purpose: "Custom styling", status: "✅ Implemented" },
         { name: "Bootstrap", version: "4.x (CDN)", purpose: "UI components & grid", status: "✅ Implemented" },
         { name: "Font Awesome", version: "5.x (CDN)", purpose: "Icons", status: "✅ Implemented" }
-      ]
-    }
-  ];
-
-  const features = [
-    {
-      category: "✅ Implemented Features",
-      items: [
-        "Single Page Application (SPA) architecture",
-        "Component-based React structure",
-        "Responsive design for mobile and desktop",
-        "React Router navigation",
-        "Home page with hero section",
-        "Features showcase (How We Work)",
-        "Donation items grid layout",
-        "Call-to-action components",
-        "Docker development environment",
-        "Makefile automation"
-      ]
-    },
-    {
-      category: "🚧 In Progress",
-      items: [
-        "Donation flow components (UI structure ready)",
-        "User authentication UI elements",
-        "Multi-step form navigation",
-        "Location-based services setup"
-      ]
-    },
-    {
-      category: "📋 Planned Features",
-      items: [
-        "Backend API integration",
-        "Database connectivity",
-        "User registration & login",
-        "Real-time donation tracking",
-        "Geolocation services",
-        "Payment gateway integration",
-        "Admin dashboard",
-        "Mobile app version"
       ]
     }
   ];
@@ -158,6 +116,21 @@ export default function DevStatus() {
             <span className="dev-logo-connect">Connect</span>
           </div>
           <h1>Development Status & Project Overview</h1>
+          
+          {/* Project Overview Section */}
+          <div className="project-overview">
+            <div className="overview-card">
+              <h2>Project Overview</h2>
+              <p>
+                <strong>Pandemic Relief Connect</strong> is a modern React-based web platform designed to facilitate 
+                donation collection and distribution during crisis situations. Built with React 18, React Router v6, 
+                and modern development practices, the platform connects communities in need with generous donors through 
+                an intuitive, responsive interface. The application features a comprehensive donation flow, real-time 
+                status tracking, and community coordination tools to maximize relief efforts during emergencies.
+              </p>
+            </div>
+          </div>
+          
           <div className="project-info">
             <div className="info-card">
               <h3>Pandemic Relief Connect Platform</h3>
@@ -195,17 +168,46 @@ export default function DevStatus() {
         {/* Features Section */}
         <section className="features-section">
           <h2>Features & Functionality</h2>
-          <div className="features-grid">
-            {features.map((category, index) => (
-              <div key={index} className="feature-category">
-                <h3>{category.category}</h3>
+          <div className="features-compact">
+            <div className="features-row">
+              <div className="feature-list">
+                <h3>✅ Implemented</h3>
                 <ul>
-                  {category.items.map((item, itemIndex) => (
-                    <li key={itemIndex}>{item}</li>
-                  ))}
+                  <li>Single Page Application (SPA) architecture</li>
+                  <li>Component-based React structure</li>
+                  <li>Responsive design for mobile and desktop</li>
+                  <li>React Router navigation</li>
+                  <li>Home page with hero section</li>
+                  <li>Features showcase (How We Work)</li>
+                  <li>Donation items grid layout</li>
+                  <li>Call-to-action components</li>
+                  <li>Docker development environment</li>
+                  <li>Makefile automation</li>
                 </ul>
               </div>
-            ))}
+              <div className="feature-list">
+                <h3>🚧 In Progress</h3>
+                <ul>
+                  <li>Donation flow components (UI structure ready)</li>
+                  <li>User authentication UI elements</li>
+                  <li>Multi-step form navigation</li>
+                  <li>Location-based services setup</li>
+                </ul>
+              </div>
+              <div className="feature-list">
+                <h3>📋 Planned</h3>
+                <ul>
+                  <li>Backend API integration</li>
+                  <li>Database connectivity</li>
+                  <li>User registration & login</li>
+                  <li>Real-time donation tracking</li>
+                  <li>Geolocation services</li>
+                  <li>Payment gateway integration</li>
+                  <li>Admin dashboard</li>
+                  <li>Mobile app version</li>
+                </ul>
+              </div>
+            </div>
           </div>
         </section>
 

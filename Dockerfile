@@ -1,5 +1,5 @@
-# Use Node.js 17 which supports --openssl-legacy-provider
-FROM node:17-alpine
+# Use Node.js 18 LTS for modern compatibility
+FROM node:18-alpine
 
 # Set working directory
 WORKDIR /app
@@ -13,11 +13,8 @@ RUN npm install
 # Copy source code
 COPY . .
 
-# Make start script executable
-RUN chmod +x start.sh
-
 # Expose port 3000
 EXPOSE 3000
 
-# Start the development server using our custom script
-CMD ["./start.sh"]
+# Start the development server
+CMD ["npm", "start"]

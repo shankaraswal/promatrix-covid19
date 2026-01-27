@@ -94,13 +94,13 @@ prod:
 .PHONY: prod-local
 prod-local:
 	@echo "Building production version locally..."
-	npm run build:legacy
+	npm run build
 
 # Start development server locally (without Docker)
 .PHONY: start-local
 start-local:
 	@echo "Starting development server locally..."
-	npm run start:legacy
+	npm start
 
 # Check if containers are running
 .PHONY: status

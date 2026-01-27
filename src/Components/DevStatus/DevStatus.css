@@ -56,6 +56,36 @@
     margin-top: 2rem;
 }
 
+.project-overview {
+    display: flex;
+    justify-content: center;
+    margin: 1.5rem 0;
+}
+
+.overview-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    max-width: 800px;
+    border-left: 4px solid #e74c3c;
+}
+
+.overview-card h2 {
+    color: #2c3e50;
+    margin-bottom: 0.8rem;
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+.overview-card p {
+    color: #34495e;
+    line-height: 1.5;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
 .info-card {
     background: white;
     padding: 2rem;
@@ -78,79 +108,79 @@
 
 /* Technology Stack Section */
 .tech-stack-section {
-    margin-bottom: 4rem;
+    margin-bottom: 2.5rem;
 }
 
 .tech-stack-section h2 {
     color: #2c3e50;
     text-align: center;
-    margin-bottom: 2rem;
-    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
 }
 
 .tech-category {
-    margin-bottom: 3rem;
+    margin-bottom: 2rem;
 }
 
 .tech-category h3 {
     color: #34495e;
-    margin-bottom: 1.5rem;
-    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
     border-bottom: 2px solid #e74c3c;
-    padding-bottom: 0.5rem;
+    padding-bottom: 0.3rem;
 }
 
 .tech-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
 }
 
 .tech-card {
     background: white;
-    padding: 1.5rem;
-    border-radius: 8px;
+    padding: 1rem;
+    border-radius: 6px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     transition: transform 0.2s ease;
 }
 
 .tech-card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transform: translateY(-1px);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
 }
 
 .tech-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 1rem;
+    margin-bottom: 0.5rem;
 }
 
 .tech-header h4 {
     color: #2c3e50;
     margin: 0;
-    font-size: 1.2rem;
+    font-size: 1.1rem;
 }
 
 .version-badge {
     background: #3498db;
     color: white;
-    padding: 0.25rem 0.75rem;
-    border-radius: 15px;
-    font-size: 0.8rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
     font-weight: 600;
 }
 
 .tech-purpose {
     color: #7f8c8d;
-    margin-bottom: 1rem;
-    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.85rem;
 }
 
 .status-badge {
-    padding: 0.25rem 0.75rem;
-    border-radius: 15px;
-    font-size: 0.8rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
     font-weight: 600;
 }
 
@@ -166,110 +196,121 @@
 
 /* Features Section */
 .features-section {
-    margin-bottom: 4rem;
+    margin-bottom: 2.5rem;
 }
 
 .features-section h2 {
     color: #2c3e50;
     text-align: center;
-    margin-bottom: 2rem;
-    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
 }
 
-.features-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-    gap: 2rem;
-}
-
-.feature-category {
+.features-compact {
     background: white;
-    padding: 2rem;
+    padding: 1.5rem;
     border-radius: 8px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
-.feature-category h3 {
-    margin-bottom: 1.5rem;
-    font-size: 1.3rem;
+.features-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
 }
 
-.feature-category ul {
+.feature-list h3 {
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #ecf0f1;
+}
+
+.feature-list ul {
     list-style: none;
     padding: 0;
+    margin: 0;
 }
 
-.feature-category li {
-    padding: 0.5rem 0;
-    border-bottom: 1px solid #ecf0f1;
+.feature-list li {
+    padding: 0.4rem 0;
     color: #34495e;
+    font-size: 0.9rem;
+    position: relative;
+    padding-left: 1rem;
 }
 
-.feature-category li:last-child {
-    border-bottom: none;
+.feature-list li:before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #e74c3c;
+    font-weight: bold;
 }
 
 /* Issues Section */
 .issues-section {
-    margin-bottom: 4rem;
+    margin-bottom: 2.5rem;
 }
 
 .issues-section h2 {
     color: #2c3e50;
     text-align: center;
-    margin-bottom: 2rem;
-    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
 }
 
 .priority-group {
-    margin-bottom: 2rem;
+    margin-bottom: 1.5rem;
 }
 
 .priority-group h3 {
-    font-size: 1.4rem;
-    margin-bottom: 1rem;
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
 }
 
 .issue-card {
     background: white;
-    padding: 1.5rem;
-    border-radius: 8px;
+    padding: 1rem;
+    border-radius: 6px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    margin-bottom: 1rem;
+    margin-bottom: 0.8rem;
 }
 
 .issue-card h4 {
     color: #e74c3c;
-    margin-bottom: 1rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
 }
 
 .issue-card p {
-    margin: 0.5rem 0;
+    margin: 0.3rem 0;
     color: #34495e;
+    font-size: 0.9rem;
 }
 
 /* Roadmap Section */
 .roadmap-section {
-    margin-bottom: 4rem;
+    margin-bottom: 2.5rem;
 }
 
 .roadmap-section h2 {
     color: #2c3e50;
     text-align: center;
-    margin-bottom: 2rem;
-    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
 }
 
 .roadmap-timeline {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
 }
 
 .phase-card {
     background: white;
-    padding: 2rem;
-    border-radius: 8px;
+    padding: 1.5rem;
+    border-radius: 6px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     border-left: 4px solid #e74c3c;
 }
@@ -278,34 +319,36 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1rem;
 }
 
 .phase-header h3 {
     color: #2c3e50;
     margin: 0;
-    font-size: 1.3rem;
+    font-size: 1.2rem;
 }
 
 .timeline-badge {
     background: #95a5a6;
     color: white;
-    padding: 0.25rem 0.75rem;
-    border-radius: 15px;
-    font-size: 0.8rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
     font-weight: 600;
 }
 
 .phase-card ul {
     list-style: none;
     padding: 0;
+    margin: 0;
 }
 
 .phase-card li {
-    padding: 0.5rem 0;
+    padding: 0.3rem 0;
     color: #34495e;
     position: relative;
-    padding-left: 1.5rem;
+    padding-left: 1.2rem;
+    font-size: 0.9rem;
 }
 
 .phase-card li:before {
@@ -318,85 +361,87 @@
 
 /* Stats Section */
 .stats-section {
-    margin-bottom: 4rem;
+    margin-bottom: 2.5rem;
 }
 
 .stats-section h2 {
     color: #2c3e50;
     text-align: center;
-    margin-bottom: 2rem;
-    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
 }
 
 .stats-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.5rem;
 }
 
 .stat-card {
     background: white;
-    padding: 2rem;
-    border-radius: 8px;
+    padding: 1.5rem;
+    border-radius: 6px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     text-align: center;
 }
 
 .stat-card h3 {
     color: #34495e;
-    margin-bottom: 1rem;
-    font-size: 1.1rem;
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
 }
 
 .stat-number {
-    font-size: 3rem;
+    font-size: 2.5rem;
     font-weight: bold;
     color: #e74c3c;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.3rem;
 }
 
 .stat-card p {
     color: #7f8c8d;
     margin: 0;
+    font-size: 0.9rem;
 }
 
 /* Commands Section */
 .commands-section {
-    margin-bottom: 2rem;
+    margin-bottom: 1.5rem;
 }
 
 .commands-section h2 {
     color: #2c3e50;
     text-align: center;
-    margin-bottom: 2rem;
-    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
 }
 
 .commands-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
 }
 
 .command-card {
     background: #2c3e50;
     color: white;
-    padding: 1.5rem;
-    border-radius: 8px;
+    padding: 1rem;
+    border-radius: 6px;
     text-align: center;
 }
 
 .command-card h4 {
-    margin-bottom: 1rem;
+    margin-bottom: 0.8rem;
     color: #ecf0f1;
+    font-size: 1rem;
 }
 
 .command-card code {
     background: #34495e;
-    padding: 0.5rem 1rem;
+    padding: 0.4rem 0.8rem;
     border-radius: 4px;
     font-family: 'Courier New', monospace;
-    font-size: 1.1rem;
+    font-size: 1rem;
     display: inline-block;
 }
 
