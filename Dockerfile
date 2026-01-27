@@ -1,5 +1,5 @@
-# Use Node.js 16 which is compatible with react-scripts 3.4.1
-FROM node:16-alpine
+# Use Node.js 18 LTS for modern compatibility
+FROM node:18-alpine
 
 # Set working directory
 WORKDIR /app

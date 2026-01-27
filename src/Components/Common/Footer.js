@@ -22,16 +22,16 @@ export default function Footer() {
               and distribution to help those in need during pandemic situations and emergency relief efforts.
             </p>
             <div className="social-links">
-              <a href="#" aria-label="Facebook" className="social-link">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="social-link">
                 <i className="fa fa-facebook"></i>
               </a>
-              <a href="#" aria-label="Twitter" className="social-link">
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter" className="social-link">
                 <i className="fa fa-twitter"></i>
               </a>
-              <a href="#" aria-label="Instagram" className="social-link">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="social-link">
                 <i className="fa fa-instagram"></i>
               </a>
-              <a href="#" aria-label="LinkedIn" className="social-link">
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="social-link">
                 <i className="fa fa-linkedin"></i>
               </a>
             </div>

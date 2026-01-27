@@ -40,7 +40,7 @@ export default class Navigation extends Component {
                 </NavLink>
               </li>
               <li className='nav-item'>
-                <NavLink className='nav-link' to='/'>
+                <NavLink className='nav-link' to='/contact'>
                   Contact Us
                 </NavLink>
               </li>
