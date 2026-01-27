@@ -53,6 +53,7 @@
 /* Project Info Section */
 .project-info-section {
     margin-bottom: 2rem;
+    width: 100%;
 }
 
 .project-info-card {
@@ -61,7 +62,6 @@
     border-radius: 8px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     border-left: 4px solid #e74c3c;
-    max-width: 900px;
     margin: 0 auto;
 }
 
@@ -226,6 +226,7 @@
     position: relative;
     padding-left: 1rem;
     line-height: 1.4;
+    text-align: left;
 }
 
 .feature-category li:before {

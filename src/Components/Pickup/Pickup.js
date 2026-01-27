@@ -68,7 +68,7 @@ export default function Pickup() {
                 <li>You'll get updates on how your donation helps the community</li>
               </ul>
             </div>
-            <button 
+            <button
               className="btn btn-primary"
               onClick={() => {
                 setIsSubmitted(false);
@@ -107,7 +107,7 @@ export default function Pickup() {
         <div className="donation-header">
           <h1>Make a Donation</h1>
           <p>Help us support communities in need during crisis situations</p>
-          
+
           {/* Progress Indicator */}
           <div className="progress-indicator">
             <div className={`step ${currentStep >= 1 ? 'active' : ''}`}>
@@ -130,7 +130,7 @@ export default function Pickup() {
           {currentStep === 1 && (
             <div className="form-step">
               <h3>Step 1: Choose Donation Type</h3>
-              
+
               <div className="donation-type-selector">
                 <div className="form-group">
                   <label className="radio-card">
@@ -148,7 +148,7 @@ export default function Pickup() {
                     </div>
                   </label>
                 </div>
-                
+
                 <div className="form-group">
                   <label className="radio-card">
                     <input
@@ -180,7 +180,7 @@ export default function Pickup() {
                     placeholder="Enter your full name"
                   />
                 </div>
-                
+
                 <div className="form-group">
                   <label htmlFor="email">Email Address *</label>
                   <input
@@ -214,7 +214,7 @@ export default function Pickup() {
           {currentStep === 2 && (
             <div className="form-step">
               <h3>Step 2: Donation Details</h3>
-              
+
               {formData.donationType === 'items' ? (
                 <>
                   <div className="form-group">
@@ -288,7 +288,7 @@ export default function Pickup() {
                         key={amount}
                         type="button"
                         className="amount-btn"
-                        onClick={() => setFormData(prev => ({...prev, monetaryAmount: amount}))}
+                        onClick={() => setFormData(prev => ({ ...prev, monetaryAmount: amount }))}
                       >
                         ${amount}
                       </button>
@@ -317,7 +317,7 @@ export default function Pickup() {
           {currentStep === 3 && (
             <div className="form-step">
               <h3>Step 3: {formData.donationType === 'items' ? 'Pickup' : 'Contact'} Information</h3>
-              
+
               {formData.donationType === 'items' && (
                 <>
                   <div className="form-group">
@@ -346,7 +346,7 @@ export default function Pickup() {
                         placeholder="City"
                       />
                     </div>
-                    
+
                     <div className="form-group">
                       <label htmlFor="zipCode">ZIP Code *</label>
                       <input
@@ -373,7 +373,7 @@ export default function Pickup() {
                         min={new Date().toISOString().split('T')[0]}
                       />
                     </div>
-                    
+
                     <div className="form-group">
                       <label htmlFor="pickupTime">Preferred Time</label>
                       <select
@@ -427,7 +427,7 @@ export default function Pickup() {
                 Previous
               </button>
             )}
-            
+
             {currentStep < 3 ? (
               <button type="button" className="btn btn-primary" onClick={handleNext}>
                 Next
