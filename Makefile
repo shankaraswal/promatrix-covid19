@@ -90,6 +90,18 @@ prod:
 	@echo "Building production version..."
 	docker-compose run --rm react-app npm run build
 
+# Build production version locally
+.PHONY: prod-local
+prod-local:
+	@echo "Building production version locally..."
+	npm run build:legacy
+
+# Start development server locally (without Docker)
+.PHONY: start-local
+start-local:
+	@echo "Starting development server locally..."
+	npm run start:legacy
+
 # Check if containers are running
 .PHONY: status
 status:

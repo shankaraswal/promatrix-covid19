@@ -1,5 +1,5 @@
-# Use Node.js 16 which is compatible with react-scripts 3.4.1
-FROM node:16-alpine
+# Use Node.js 17 which supports --openssl-legacy-provider
+FROM node:17-alpine
 
 # Set working directory
 WORKDIR /app
@@ -13,8 +13,11 @@ RUN npm install
 # Copy source code
 COPY . .
 
+# Make start script executable
+RUN chmod +x start.sh
+
 # Expose port 3000
 EXPOSE 3000
 
-# Start the development server
-CMD ["npm", "start"]
+# Start the development server using our custom script
+CMD ["./start.sh"]

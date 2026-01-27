@@ -1,23 +1,12 @@
 {
   "version": 2,
-  "name": "pandemic-relief-connect",
   "build": {
     "env": {
-      "NODE_OPTIONS": "--openssl-legacy-provider",
-      "NODE_VERSION": "16.20.0",
-      "NPM_VERSION": "8.19.4"
+      "NODE_OPTIONS": "--openssl-legacy-provider"
     }
   },
-  "env": {
-    "NODE_OPTIONS": "--openssl-legacy-provider"
-  },
-  "buildCommand": "NODE_OPTIONS='--openssl-legacy-provider' npm run build",
+  "buildCommand": "./build.sh",
   "outputDirectory": "build",
-  "framework": "create-react-app",
-  "installCommand": "npm ci",
-  "functions": {
-    "app/api/**/*.js": {
-      "runtime": "nodejs16.x"
-    }
-  }
+  "framework": null,
+  "installCommand": "npm ci"
 }
