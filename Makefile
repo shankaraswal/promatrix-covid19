@@ -1,8 +1,8 @@
-# Makefile for React COVID-19 Project
+# Makefile for Pandemic Relief Connect Project
 
 # Variables
-DOCKER_IMAGE_NAME = react-covid-app
-CONTAINER_NAME = react-covid-container
+DOCKER_IMAGE_NAME = pandemic-relief-connect
+CONTAINER_NAME = pandemic-relief-container
 PORT = 3000
 
 # Default target
@@ -24,13 +24,13 @@ help:
 # Start the application with docker-compose
 .PHONY: start
 start:
-	@echo "Starting React application..."
+	@echo "Starting Pandemic Relief Connect application..."
 	docker-compose up --build
 
 # Start in detached mode
 .PHONY: start-detached
 start-detached:
-	@echo "Starting React application in background..."
+	@echo "Starting Pandemic Relief Connect application in background..."
 	docker-compose up --build -d
 
 # Build the Docker image

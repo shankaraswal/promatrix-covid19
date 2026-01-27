@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "app/api/**/*.js": {
+      "runtime": "nodejs16.x"
+    }
+  },
+  "build": {
+    "env": {
+      "NODE_OPTIONS": "--openssl-legacy-provider"
+    }
+  },
+  "buildCommand": "NODE_OPTIONS='--openssl-legacy-provider' npm run build",
+  "outputDirectory": "build",
+  "framework": "create-react-app"
+}
