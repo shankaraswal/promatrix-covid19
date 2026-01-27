@@ -11,6 +11,7 @@ import Footer from "./Components/Common/Footer";
 import Home from "./Components/Home/Home";
 import Pickup from "./Components/Pickup/Pickup";
 import DevStatus from "./Components/DevStatus/DevStatus";
+import Contact from "./Components/Contact/Contact";
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
             <Route path='/' element={<Home />} />
             <Route path='/donate' element={<Pickup />} />
             <Route path='/dev-status' element={<DevStatus />} />
+            <Route path='/contact' element={<Contact />} />
           </Routes>
           <Footer />
         </div>
